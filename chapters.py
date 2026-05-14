@@ -40,11 +40,11 @@ def chapter_river():
 
         else:
             # 2. No
-            game_over("You were very de-hydrated and died of thirst when you were walking. \U0001F480")
+            game_over("You were very dehydrated and died of thirst when you were walking. \U0001F480")
 
     else:
         # 1. Swim
-        game_over("You swam across the river and were eaten by an aligator \U0001F480")
+        game_over("You swam across the river and were eaten by an alligator \U0001F480")
 
 
 
@@ -68,7 +68,7 @@ def chapter_stranger():
         # 1. Yes
         if GUIInstance.ask_question("You talk a wizard and he asks you, do you want to be a wizard?", "Yes", "No"):
             # 2. Yes
-            game_over("You bacome a wizard and WIN the game! \U0001f3c6", win=True)
+            game_over("You become a wizard and WIN the game! \U0001f3c6", win=True)
         else:
             # 2. No
             game_over("The stranger was not pleased by you and murdered you. \U0001F480")
